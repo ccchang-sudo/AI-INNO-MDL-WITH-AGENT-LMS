@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-23T09:08:29.420Z",
+ "updated": "2026-12-23T09:08:39.916Z",
  "note": "由教師模式自動維護（請勿手動改檔名）。visible=false 的教材學生看不到；「教師專區」預設整個單元隱藏。",
  "announcements": [
   {
@@ -499,7 +499,7 @@
      "path": "downloads/teacher/manual.docx",
      "fileName": "教師示範手冊.docx",
      "size": 29588,
-     "visible": true,
+     "visible": false,
      "created": "2026-12-18T08:46:06Z"
     },
     {
