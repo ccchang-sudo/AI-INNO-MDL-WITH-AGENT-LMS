@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-18T08:46:06Z",
+ "updated": "2026-12-23T09:08:22.735Z",
  "note": "由教師模式自動維護（請勿手動改檔名）。visible=false 的教材學生看不到；「教師專區」預設整個單元隱藏。",
  "announcements": [
   {
@@ -488,7 +488,7 @@
    "title": "🧑‍🏫 教師專區（教師示範教材包）",
    "short": "教師專區",
    "cls": "off",
-   "visible": false,
+   "visible": true,
    "materials": [
     {
      "id": "m-manual",
@@ -499,7 +499,7 @@
      "path": "downloads/teacher/manual.docx",
      "fileName": "教師示範手冊.docx",
      "size": 29588,
-     "visible": false,
+     "visible": true,
      "created": "2026-12-18T08:46:06Z"
     },
     {
@@ -511,7 +511,7 @@
      "path": "downloads/teacher/brand-examples.docx",
      "fileName": "示範品牌範例集.docx",
      "size": 26477,
-     "visible": false,
+     "visible": true,
      "created": "2026-12-18T08:46:06Z"
     },
     {
@@ -523,7 +523,7 @@
      "path": "downloads/agent/4_越權測試題清單.md",
      "fileName": "4_越權測試題清單.md",
      "size": 1311,
-     "visible": false,
+     "visible": true,
      "created": "2026-12-18T08:46:06Z"
     }
    ]
